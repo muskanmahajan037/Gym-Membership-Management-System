@@ -1,0 +1,8 @@
+
+Gym Membership Plans
+
+1. Monthly Plan - Rs. 1000
+2. Quarterly Plan - Rs. 2500
+3. Yearly Plan - Rs. 8000
+
+Members can select and purchase any membership plan.
